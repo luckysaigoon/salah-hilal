@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salah &amp; Hilal</title>
+<meta name="description" content="Prayer times and Hijri calendar for iPhone. Everything is calculated on your iPhone; no data is collected.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="brand">
+  <img src="icon.png" alt="" width="56" height="56">
+  <h1>Salah &amp; Hilal</h1>
+</header>
+<p class="subtitle">Prayer times &amp; Hijri calendar</p>
+<nav class="langs" aria-label="Language">
+  <a href="#en" lang="en">English</a>
+  <a href="#ar" lang="ar" dir="rtl">العربية</a>
+  <a href="#es" lang="es">Español</a>
+  <a href="#id" lang="id">Bahasa Indonesia</a>
+  <a href="#fr" lang="fr">Français</a>
+</nav>
+<section class="lang" id="en" lang="en">
+  <h2>Salah &amp; Hilal</h2>
+  <p>Prayer times &amp; Hijri calendar</p>
+  <p class="summary">Salah &amp; Hilal collects no data. Everything the app does happens on your iPhone. There is no account, no advertising, no analytics and no tracking, and nothing you enter or do in the app is sent to us or to anyone else.</p>
+  <p><a href="privacy/#en">Privacy Policy</a> · <a href="support/#en">Support</a></p>
+</section>
+<section class="lang" id="ar" lang="ar" dir="rtl">
+  <h2>الصلاة والهلال</h2>
+  <p>مواقيت الصلاة والتقويم الهجري</p>
+  <p class="summary">لا يجمع تطبيق «الصلاة والهلال» أي بيانات. كل ما يقوم به التطبيق يجري على جهاز الآيفون الخاص بك: لا حساب ولا إعلانات ولا تحليلات ولا تتبّع، ولا يُرسَل أي شيء تُدخله أو تفعله في التطبيق إلينا أو إلى أي جهة أخرى.</p>
+  <p><a href="privacy/#ar">سياسة الخصوصية</a> · <a href="support/#ar">الدعم</a></p>
+</section>
+<section class="lang" id="es" lang="es">
+  <h2>Salah &amp; Hilal</h2>
+  <p>Horarios de oración y calendario de la Hégira</p>
+  <p class="summary">Salah &amp; Hilal no recopila ningún dato. Todo lo que hace la app ocurre en tu iPhone: sin cuenta, sin publicidad, sin analíticas y sin rastreo, y nada de lo que introduces o haces en la app se nos envía a nosotros ni a nadie más.</p>
+  <p><a href="privacy/#es">Política de privacidad</a> · <a href="support/#es">Ayuda</a></p>
+</section>
+<section class="lang" id="id" lang="id">
+  <h2>Salat &amp; Hilal</h2>
+  <p>Jadwal salat &amp; kalender Hijriah</p>
+  <p class="summary">Salat &amp; Hilal tidak mengumpulkan data apa pun. Semua yang dilakukan aplikasi ini terjadi di iPhone Anda: tanpa akun, tanpa iklan, tanpa analitik, dan tanpa pelacakan. Tidak ada yang Anda masukkan atau lakukan di aplikasi yang dikirim kepada kami atau kepada pihak lain.</p>
+  <p><a href="privacy/#id">Kebijakan Privasi</a> · <a href="support/#id">Bantuan</a></p>
+</section>
+<section class="lang" id="fr" lang="fr">
+  <h2>Salah &amp; Hilal</h2>
+  <p>Horaires de prière et calendrier de l’Hégire</p>
+  <p class="summary">Salah &amp; Hilal ne collecte aucune donnée. Tout ce que fait l’app se passe sur votre iPhone : pas de compte, pas de publicité, pas de mesure d’audience, pas de pistage, et rien de ce que vous saisissez ou faites dans l’app n’est envoyé, ni à nous ni à qui que ce soit.</p>
+  <p><a href="privacy/#fr">Politique de confidentialité</a> · <a href="support/#fr">Assistance</a></p>
+</section>
+<footer><a href="">Salah &amp; Hilal</a> · <a href="privacy/">Privacy Policy</a> · <a href="support/">Support</a></footer>
+</main>
+<script>
+(function () {
+  if (location.hash) return;
+  var langs = ["en", "ar", "es", "id", "fr"];
+  var prefs = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < prefs.length; i++) {
+    var code = (prefs[i] || "").slice(0, 2).toLowerCase();
+    if (code === "en") return;
+    if (code === "in") code = "id";
+    if (langs.indexOf(code) >= 0) { location.replace("#" + code); return; }
+  }
+})();
+</script>
+</body>
+</html>
